@@ -1,0 +1,24 @@
+{
+  "name": "task03-jwt-authentication",
+  "version": "1.0.0",
+  "description": "Prodigy Infotech BD - Task 03: JWT-Based Authentication & Authorization",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["jwt", "authentication", "authorization", "bcrypt", "rbac", "nodejs", "express"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "lowdb": "^1.0.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
